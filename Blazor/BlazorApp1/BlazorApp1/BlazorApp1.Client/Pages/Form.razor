@@ -1,0 +1,58 @@
+﻿@page "/Form"
+@rendermode InteractiveWebAssembly
+
+<h3>form</h3>
+
+<form @onsubmit = "SubmitFrom" method="post" @formname="startship-form">
+    <div>
+        <label>
+            Name:
+            <InputText  @bind-Value=Ship.Name ></InputText>
+        </label>
+        <label>
+            Speed:
+            <InputNumber   @bind-Value=Ship.Speed ></InputNumber>
+        </label>
+        <label>
+            Real:
+            <InputCheckbox   @bind-Value=Ship.Real ></InputCheckbox>
+        </label>
+        <button type="submit">Save</button>
+    </div>
+</form>
+
+<table>
+    @foreach(var ship in StartShips)
+    {
+        <tr>
+            <td>@ship.Name</td>
+            <td>@ship.Speed</td>
+            <td>@(ship.Real? "På riktigt" : "På låtsas")</td>
+        </tr>
+    }
+</table>
+
+@code {
+    [SupplyParameterFromForm]
+    public StartShip Ship { get; set; } = new();
+
+    List<StartShip> StartShips { get; set; } = new();
+
+    private void SubmitFrom ()
+    {
+        StartShip newShip = new()
+            {
+                Name = Ship.Name,
+                Speed = Ship.Speed,
+                Real = Ship.Real
+            };
+            StartShips.Add(newShip);
+    }
+
+    public class StartShip
+    {
+        public string Name { get; set; }
+        public int Speed { get; set; }
+        public bool Real { get; set; }
+    }
+}

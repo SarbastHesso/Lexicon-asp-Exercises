@@ -1,0 +1,58 @@
+html, body {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+    height: 100%;
+}
+
+body {
+    background-color: #5b4160;
+}
+
+#form {
+    margin: 2rem 1rem;
+}
+
+#formInput {
+    border-radius: .5rem 0 0 .5rem;
+    outline: none;
+}
+
+#addBtn {
+    border-radius: 0 .5rem .5rem 0;
+    outline: none;
+    border: none;
+}
+
+.todo-group {
+    width: 100%;
+    display: flex;
+    align-items: center;
+    background-color: #9d8aa1;
+    margin-bottom: 1rem;
+}
+
+.todo {
+    flex-grow: 1;
+    margin-bottom: 0;
+    padding: 0 1rem;
+    color: #eeeeee;
+    cursor: pointer;
+}
+
+.delete-btn {
+    padding: .5rem 1rem;
+    border: none;
+    outline: none;
+    background-color: rgb(133, 17, 17);
+    color: #ffffff;
+}
+
+.completed {
+    background-color: #c5c1c1;
+}
+
+.completed .todo {
+    text-decoration: line-through;
+    color: #5b4160;
+}

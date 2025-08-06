@@ -1,0 +1,18 @@
+﻿@model LoginVM
+
+<h3>Log In</h3>
+<form asp-controller="Account" asp-action="Login">
+   
+    <input asp-for="Username" placeholder="Email"/>
+    <span asp-validation-for="Username"></span>
+
+    
+    <input asp-for="Password" placeholder="Password"/>
+    <span asp-validation-for="Password"></span>
+    <br />
+    <input type="submit" value="Log In" />
+</form>
+<div asp-validation-summary="All"></div>
+<p>
+	Don't have an account? <a asp-controller="Account" asp-action="Register">Register here</a>.
+</p>

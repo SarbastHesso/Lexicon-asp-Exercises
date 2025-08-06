@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>BishBosh_2</title>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.6/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-4Q6Gf2aSP4eDXB8Miphtr37CMZZQ5oXLH2yaXMJ2w8e2ZtHTl7GptT4jmndRuHDT" crossorigin="anonymous">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="d-flex flex-column">
+
+    <header class="navbar navbar-dark bg-dark shadow">
+        <div class="container-fluid">
+            <span class="navbar-brand mb-0 h1">BISH-BOSH 2</span>
+        </div>
+    </header>
+
+    <div class="main flex-grow-1">
+        <div class="container my-4">
+
+            <div class="about bg-secondary p-3">
+                <h3 class="text-light border-bottom pb-2">Vad är Bish-Bosh?</h3>
+                <p class="text-light">Bish-Bosh är ett enkelt spel där tal som är delbara med ett valt "Bish"-nummer ersätts med ordet <span class="border px-1">Bish</span>, tal delbara med ett "Bosh"-nummer ersätts med <span class="border px-1">Bosh</span>, och om talet är delbart med båda visas <span class="border px-1">Bish-Bosh</span>. Du kan själv mata in Bish-numret, Bosh-numret och hur långt talföljden ska gå.</p>
+            </div>
+
+            <form action="" class="form my-5 p-3" id="form">
+                <div class="input-group mx-0 row mb-2">
+                    <span class="input-group-text col-sm-9">
+                        Vänligen ange ett nummer för Bish
+                        <i class="bi bi-arrow-right-circle ms-2 text-primary"></i>
+                    </span>
+                    <input type="text" aria-label="Bish" class="form-control col-sm-3 text-center" id="bish" placeholder="Bish-num">
+                </div>
+                <div class="input-group mx-0 row mb-2">
+                    <span class="input-group-text col-sm-9">
+                        Vänligen ange ett nummer för Bosh
+                        <i class="bi bi-arrow-right-circle ms-2 text-info"></i>
+                    </span>
+                    <input type="text" aria-label="Bosh" class="form-control col-sm-3 text-center" id="bosh" placeholder="Bosh-num">
+                </div>
+                <div class="input-group mx-0 row mb-2">
+                    <span class="input-group-text col-sm-9">
+                        Vänligen ange det högsta talet för loopen
+                        <i class="bi bi-arrow-right-circle ms-2"></i>
+                    </span>
+                    <input type="text" aria-label="Range" class="form-control col-sm-3 text-center" id="range" placeholder="Range-num">
+                </div>
+                <div class="input-group mx-0 row mb-2">
+                    <span class="input-group-text col-sm-9">
+                        Tryck på start för att köra loopen
+                        <i class="bi bi-arrow-right-circle ms-2"></i>
+                    </span>
+                     <button type="submit" class="btn btn-success form-control col-sm-3" id="submitBtn">Start</button>
+                </div>
+                <div class="input-group mx-0 row">
+                    <span class="input-group-text col-12 border-danger text-danger d-none" id="validationMsg">Ange endast positiva heltal för Bish, Bosh och Range.</span>
+                </div>
+            </form>
+
+            <div class="output">
+                <ul class="row justify-content-center list" id="outputList"></ul>
+            </div>
+
+        </div>
+    </div>
+
+    <footer class="bg-dark text-light">
+        <P class="text-center mt-2">&copy Sarbast Hesso</P>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.6/dist/js/bootstrap.bundle.min.js" integrity="sha384-j1CDi7MgGQ12Z7Qab0qlWQ/Qqz24Gc6BM0thvEMVjHnfYGF0rmFCozFSxQBxwHKO" crossorigin="anonymous"></script>
+    <script src="script.js"></script>
+</body>
+</html>

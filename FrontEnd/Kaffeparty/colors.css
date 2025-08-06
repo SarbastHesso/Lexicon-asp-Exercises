@@ -1,0 +1,54 @@
+:root {
+  --primary-dark: #5a351c;
+  --primary-light: #f7f3ed;
+  --secondary-dark: #88603b;
+  --secondary-light: #e4cdb2;
+}
+
+/* ----- PRIMARY DARK ----- */
+.bg-primary {
+  background-color: var(--primary-dark) !important;
+}
+
+.btn-primary {
+  background-color: var(--primary-dark) !important;
+  border-color: var(--primary-dark) !important;
+}
+
+.text-primary {
+  color: var(--primary-dark) !important;
+}
+
+/* ----- SECONDARY DARK ----- */
+.bg-secondary {
+  background-color: var(--secondary-dark) !important;
+}
+
+.btn-secondary {
+  background-color: var(--secondary-dark) !important;
+  border-color: var(--secondary-dark) !important;
+}
+
+.text-secondary {
+  color: var(--secondary-dark) !important;
+}
+
+/* ----- PRIMARY LIGHT (maps to .bg-light) ----- */
+.bg-light {
+  background-color: var(--primary-light) !important;
+}
+
+.text-light {
+  color: var(--primary-light) !important;
+}
+
+/* ----- SECONDARY LIGHT ----- */
+.bg-tertiary {
+  background-color: var(--secondary-light) !important;
+}
+
+.text-tertiary {
+  color: var(--secondary-light) !important;
+}
+
+

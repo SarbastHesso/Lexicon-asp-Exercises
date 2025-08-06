@@ -1,0 +1,31 @@
+﻿@page "/Birth-weekday"
+@rendermode InteractiveWebAssembly
+
+<h3>BirthWeekDay</h3>
+
+<div>
+    <label for="birthDate">Enter your birth date</label>
+    <input type="text" @bind="dob" id="birhtDate" />
+    <input type="button" @onclick="getTheDay" value="Get the day"/>
+</div>
+<hr />
+<h3>You were born on: @weekDay</h3>
+
+@code {
+    private string dob = "";
+    private string weekDay = "";
+
+    private void getTheDay()
+    {
+        if (dob != null)
+        {
+            bool isValid = DateTime.TryParse(dob, out var date);
+
+            if (isValid)
+            {
+                weekDay = date.DayOfWeek.ToString();
+            }
+        }
+    }
+
+}
